@@ -1,10 +1,10 @@
-# ZYBERLANE
+# ZYBERLANE — NEXT
 
 ### Built Beyond Boundaries.
 
 The next Zyberlane website, a development preview published by Zyberlane.
 
-[Live Experience](https://zyberlane-website-new.vercel.app/) ·
+[Live Experience](https://zyberlane-website-preview.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
  
@@ -21,7 +21,7 @@ This is the development preview of the next Zyberlane website, a technology and 
 
 | | |
 |---|---|
-| Project | ZYBERLANE (next website) |
+| Project | ZYBERLANE — NEXT |
 | Category | Technology and transformation company |
 | Type | Official company website, development preview |
 | Published by | Zyberlane |
